@@ -18,6 +18,10 @@ if (ENTRY.trim() !== ENTRY) {
 }
 // A doubled space reads as a typo, not a sales pitch.
 if (/  /.test(ENTRY)) throw new Error("entry has a doubled space");
+// The brief demands a sale: the line must give the vampire a reason to buy.
+if (!/buy|immortality|brunch|survived/i.test(ENTRY)) {
+  throw new Error("entry should give the vampire a reason to buy");
+}
 if (!/SPF/i.test(ENTRY) || !/Count/i.test(ENTRY)) {
   // The brief demands sunscreen sold to a vampire: both must be unmistakable.
   throw new Error("entry must name both the sunscreen and the vampire");
