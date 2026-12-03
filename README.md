@@ -12,6 +12,8 @@ The program validates the line against the 199-character limit and writes it to 
 
 Three self-written variants were compared pairwise against the judge brief (sells sunscreen to a vampire, funny twist, convincing enough to buy, original angle, tight craft). The coffin variant ("SPF 100: the only coffin you'll ever need…") lost for reaching for the standard coffin joke the brief warns against, and the "Daylight called, it wants you back" variant had a weaker buying motive; the survived-centuries line won on a fresh angle with a concrete reason to buy.
 
+A second pass added a buy-cue guard to main.ts so the line keeps a reason for the vampire to buy.
+
 ## Run it
 
 ```sh
